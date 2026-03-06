@@ -1,0 +1,96 @@
+<head>
+        <title>Contact me</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+<section>
+    <h2>Contact Me</h2>
+    <form action="#" method="post">
+        <fieldset>
+        <legend>Personal Information</legend>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10 digits" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Details</legend>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="1" max="100" step="1">
+
+            <label for="birthdate">Birth Date:</label>
+            <input type="date" id="birthdate" name="birthdate">
+
+            <label for="satisfaction">Satisfaction (1-10):</label>
+            <input type="range" id="satisfaction" name="satisfaction"
+                   min="1" max="10" step="1"
+                   oninput="rangeOutput.value = satisfaction.value">
+            <output name="rangeOutput">5</output>
+
+            <label for="favcolor">Favorite Color:</label>
+            <input type="color" id="favcolor" name="favcolor">
+
+            <label for="resume">Upload File:</label>
+            <input type="file" id="resume" name="resume">
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferences</legend>
+
+            <p>Gender:</p>
+            <label>
+                <input type="radio" name="gender" value="male" required> Male
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="female"> Female
+            </label>
+
+            <p>Hobbies:</p>
+            <label>
+                <input type="checkbox" name="hobby" value="reading"> Reading
+            </label>
+
+            <label>
+                <input type="checkbox" name="hobby" value="gaming"> Gaming
+            </label>
+
+            <label>
+                <input type="checkbox" name="hobby" value="sports"> Sports
+            </label>
+
+            <label for="country">Country:</label>
+            <select id="country" name="country">
+                <optgroup label="Asia">
+                    <option value="vietnam">Vietnam</option>
+                    <option value="japan">Japan</option>
+                </optgroup>
+                <optgroup label="Europe">
+                    <option value="germany">Germany</option>
+                    <option value="france">France</option>
+                </optgroup>
+            </select>
+
+            <label for="city">City:</label>
+            <input type="city" id="city" name="city">
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" cols="30"></textarea>
+        </fieldset>
+
+        <input type="hidden" name="form-id" value="contact-form">
+
+        <div class="form-buttons">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+</section>
